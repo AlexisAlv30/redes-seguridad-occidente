@@ -684,12 +684,19 @@
 }
 input[type="range"] {
   flex: 1;
-  height: 6px;
+  /* 44px de área táctil = 19px + barra visible de 6px + 19px (ver padding-block abajo) */
+  height: 44px;
   appearance: none;
   -webkit-appearance: none;
   border-radius: 6px;
   background: linear-gradient(90deg, var(--cyan-400) 0%, var(--blue-500) var(--fill, 25%), var(--navy-700) var(--fill, 25%));
   cursor: pointer;
+  /* Móvil: el arrastre horizontal mueve el slider; el vertical sigue haciendo scroll */
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+  /* Área táctil más cómoda (mín. ~44px) sin cambiar el aspecto de la barra */
+  padding-block: 19px;
+  background-clip: content-box;
 }
 input[type="range"]::-webkit-slider-thumb {
   -webkit-appearance: none;
@@ -888,11 +895,12 @@ select.input option { background: var(--navy-900); color: var(--white); }
   right: clamp(14px, 3vw, 24px);
   bottom: clamp(14px, 3vw, 24px);
   z-index: 1100;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.75rem;
+  /* El contenedor NO debe capturar toques: solo el botón y el panel abierto.
+     (Antes el panel oculto seguía ocupando espacio y el contenedor transparente
+     bloqueaba los toques en buena parte de la pantalla en móvil.) */
+  pointer-events: none;
 }
+.wa__fab, .wa.is-open .wa__panel { pointer-events: auto; }
 .wa__fab {
   position: relative;
   display: grid;
@@ -935,6 +943,11 @@ select.input option { background: var(--navy-900); color: var(--white); }
 .wa.is-open .wa__badge, .wa.was-opened .wa__badge { display: none; }
 
 .wa__panel {
+  /* Fuera del flujo: así el contenedor .wa solo mide lo que el botón flotante */
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.75rem);
+  pointer-events: none;
   width: min(340px, calc(100vw - 28px));
   overflow: hidden;
   border-radius: 18px;
