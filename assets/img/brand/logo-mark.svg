@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="g" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#2f6bff"/>
+    </linearGradient>
+  </defs>
+  <!-- Escudo / atalaya -->
+  <path d="M24 3 6 10v12c0 11.2 7.6 20.4 18 23 10.4-2.6 18-11.8 18-23V10L24 3Z" fill="#0a1428" stroke="url(#g)" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Lente -->
+  <circle cx="24" cy="22" r="8" stroke="url(#g)" stroke-width="2.5"/>
+  <circle cx="24" cy="22" r="3" fill="#22d3ee"/>
+  <!-- Base de la torre -->
+  <path d="M17 36h14" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,85 @@
+/* ==========================================================================
+   ATALAYA · Design tokens
+   Paleta: Deep Navy + acentos azul eléctrico / cian / esmeralda
+   ========================================================================== */
+:root {
+  /* --- Navy / Slate (superficies oscuras) --- */
+  --navy-950: #040914;
+  --navy-900: #071024;
+  --navy-850: #0a1630;
+  --navy-800: #0f1d3d;
+  --navy-700: #1a2a52;
+  --slate-600: #475569;
+  --slate-500: #64748b;
+  --slate-400: #94a3b8;
+  --slate-300: #cbd5e1;
+  --slate-200: #e2e8f0;
+  --slate-100: #f1f5f9;
+  --slate-50:  #f6f8fc;
+  --white:     #ffffff;
+
+  /* --- Acentos --- */
+  --blue-500:    #2f6bff;
+  --blue-400:    #4d86ff;
+  --cyan-400:    #22d3ee;
+  --cyan-300:    #67e8f9;
+  --emerald-400: #34d399;
+  --emerald-500: #10b981;
+  --whatsapp:    #25d366;
+  --whatsapp-dk: #128c4a;
+
+  /* --- Semánticos --- */
+  --bg:            var(--white);
+  --bg-soft:       var(--slate-50);
+  --bg-dark:       var(--navy-950);
+  --text:          #0b1324;
+  --text-muted:    var(--slate-600);
+  --text-on-dark:  #e6ecf7;
+  --muted-on-dark: var(--slate-400);
+  --border:        var(--slate-200);
+  --border-dark:   rgba(148, 163, 184, 0.14);
+  --accent:        var(--blue-500);
+  --accent-2:      var(--cyan-400);
+  --success:       var(--emerald-400);
+
+  --gradient-accent: linear-gradient(135deg, var(--cyan-400) 0%, var(--blue-500) 100%);
+  --gradient-text:   linear-gradient(120deg, #a5f3fc 0%, var(--cyan-400) 35%, var(--blue-400) 100%);
+  --glass-bg:        rgba(15, 29, 61, 0.55);
+  --glass-border:    rgba(148, 197, 255, 0.16);
+
+  /* --- Tipografía --- */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+
+  --fs-xs:   0.75rem;
+  --fs-sm:   0.875rem;
+  --fs-base: 1rem;
+  --fs-md:   1.125rem;
+  --fs-lg:   1.25rem;
+  --fs-xl:   clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  --fs-2xl:  clamp(1.875rem, 1.4rem + 2vw, 2.75rem);
+  --fs-hero: clamp(2.25rem, 1.4rem + 4vw, 4.1rem);
+
+  /* --- Espaciado / layout --- */
+  --container: 1200px;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --section-y: clamp(4rem, 3rem + 5vw, 7.5rem);
+  --nav-h: 72px;
+
+  /* --- Radios / sombras --- */
+  --radius-sm: 8px;
+  --radius:    14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(7, 16, 36, 0.06), 0 2px 8px rgba(7, 16, 36, 0.04);
+  --shadow:    0 10px 30px -12px rgba(7, 16, 36, 0.18);
+  --shadow-lg: 0 30px 60px -20px rgba(7, 16, 36, 0.35);
+  --glow:      0 0 0 1px rgba(34, 211, 238, 0.25), 0 10px 40px -10px rgba(47, 107, 255, 0.55);
+
+  /* --- Movimiento --- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 180ms;
+  --dur: 320ms;
+  --dur-slow: 700ms;
+}

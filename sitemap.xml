@@ -1,7 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://redes-seguridad-occidente.vercel.app/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://redes-seguridad-occidente.vercel.app/assets/img/camara-hikvision.png</image:loc>
+      <image:title>Instalación de cámaras de seguridad Hikvision en Quetzaltenango · Atalaya Seguridad &amp; Redes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://redes-seguridad-occidente.vercel.app/assets/img/dvr-hikvision.jpg</image:loc>
+      <image:title>Grabadores DVR Hikvision en Xela</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://redes-seguridad-occidente.vercel.app/assets/img/router-tenda.png</image:loc>
+      <image:title>Routers y repetidores Wi-Fi en Quetzaltenango</image:title>
+    </image:image>
   </url>
 </urlset>
