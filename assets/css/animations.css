@@ -20,6 +20,14 @@
 }
 @keyframes spin { to { transform: rotate(360deg); } }
 
+/* --- Capas puramente decorativas: nunca deben interceptar toques ni clics --- */
+.hero__bg, .hero__grid, .section--dark::before, .cta-band::before,
+.monitor, .float-chip, .feed__scan, .feed__corners,
+.radar, .radar__ring, .radar__sweep, .radar__point,
+.status-dot::after, .wa__fab::before, .service-card::before {
+  pointer-events: none;
+}
+
 /* --- Reveal on scroll ---
    Solo se ocultan los elementos si JS está activo (clase .js en <html>),
    así el contenido siempre es visible sin JavaScript. */
