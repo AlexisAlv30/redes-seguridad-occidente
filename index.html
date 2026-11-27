@@ -312,16 +312,14 @@
       <div class="container">
         <p class="brands__title">Equipamos con tecnología de marcas líderes</p>
       </div>
-      <div class="marquee" data-marquee>
+      <!-- Con 4 marcas se muestran en una fila estática centrada.
+           Si en el futuro hay muchas más, agrega data-marquee al contenedor para activar el carrusel. -->
+      <div class="marquee">
         <div class="marquee__track">
           <div class="brand-logo"><img src="assets/img/hikvision-logo.jpg" alt="Hikvision" width="300" height="200" loading="lazy"></div>
           <div class="brand-logo"><img src="assets/img/tenda-logo.png" alt="Tenda" width="800" height="600" loading="lazy"></div>
           <div class="brand-logo"><img src="assets/img/steren-logo.png" alt="Steren" width="2731" height="720" loading="lazy"></div>
-          <!-- Marcas en texto: elimina las que no trabajes o reemplázalas por su logo en assets/img/ -->
-          <div class="brand-logo brand-logo--text">Dahua</div>
-          <div class="brand-logo brand-logo--text">Ubiquiti</div>
-          <div class="brand-logo brand-logo--text">MikroTik</div>
-          <div class="brand-logo brand-logo--text">Panduit</div>
+          <div class="brand-logo"><img src="assets/img/xiaomi-logo.svg" alt="Xiaomi" width="200" height="60" loading="lazy"></div>
         </div>
       </div>
     </section>
@@ -336,26 +334,25 @@
         </div>
 
         <div class="stats" data-reveal-stagger="110">
-          <!-- ⚠️ Ajusta estas cifras a tus datos reales en data-count -->
           <div class="stat glass" data-reveal>
-            <div class="stat__icon"><svg class="ico" aria-hidden="true"><use href="#i-cctv"/></svg></div>
-            <div class="stat__value" data-count="500" data-prefix="+">+500</div>
-            <p class="stat__label">Cámaras instaladas</p>
+            <div class="stat__icon"><svg class="ico" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <div class="stat__value stat__value--text">Certificada</div>
+            <p class="stat__label">Instalación profesional</p>
           </div>
           <div class="stat glass" data-reveal>
             <div class="stat__icon"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></div>
-            <div class="stat__value" data-count="7">7</div>
-            <p class="stat__label">Municipios con cobertura</p>
-          </div>
-          <div class="stat glass" data-reveal>
-            <div class="stat__icon"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg></div>
-            <div class="stat__value" data-count="100" data-suffix="%">100%</div>
-            <p class="stat__label">Servicio a domicilio</p>
+            <div class="stat__value"><span data-count="7">7</span><span class="stat__unit">municipios</span></div>
+            <p class="stat__label">Cobertura en el Occidente</p>
           </div>
           <div class="stat glass" data-reveal>
             <div class="stat__icon"><svg class="ico" aria-hidden="true"><use href="#i-headset"/></svg></div>
-            <div class="stat__value">24/7</div>
-            <p class="stat__label">Atención por WhatsApp</p>
+            <div class="stat__value stat__value--text">Soporte</div>
+            <p class="stat__label">Técnico especializado</p>
+          </div>
+          <div class="stat glass" data-reveal>
+            <div class="stat__icon"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div>
+            <div class="stat__value stat__value--text">Garantía</div>
+            <p class="stat__label">En los equipos que instalamos</p>
           </div>
         </div>
       </div>
@@ -552,8 +549,8 @@
     </section>
 
     <!-- ===================== TESTIMONIOS ===================== -->
-    <!-- ⚠️ TESTIMONIOS DE EJEMPLO: reemplázalos por reseñas reales de tus clientes
-         (con su permiso) antes de publicar. No publiques testimonios inventados. -->
+    <!-- TESTIMONIOS OCULTOS TEMPORALMENTE mientras se recopilan reseñas reales.
+         Para reactivarlos: reemplaza el contenido de ejemplo y elimina este comentario.
     <section class="section section--soft" id="testimonios" aria-labelledby="testimonials-title">
       <div class="container">
         <div class="section-head" data-reveal>
@@ -597,6 +594,7 @@
         </div>
       </div>
     </section>
+    FIN TESTIMONIOS -->
 
     <!-- ===================== COTIZADOR ===================== -->
     <section class="section section--dark" id="cotizar" aria-labelledby="quote-title">
@@ -617,7 +615,7 @@
             </li>
             <li>
               <span class="perk-icon"><svg class="ico" aria-hidden="true"><use href="#i-award"/></svg></span>
-              <span><strong>Equipos de marcas reconocidas</strong><span>Hikvision, Tenda, Steren y más.</span></span>
+              <span><strong>Equipos de marcas reconocidas</strong><span>Hikvision, Tenda, Steren y Xiaomi.</span></span>
             </li>
           </ul>
         </div>

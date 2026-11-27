@@ -339,6 +339,14 @@
   color: var(--white);
   letter-spacing: -0.03em;
 }
+.stat__value--text { font-size: clamp(1.3rem, 1rem + 1.1vw, 1.85rem); letter-spacing: -0.01em; }
+.stat__unit {
+  margin-left: 0.4rem;
+  font-size: clamp(1rem, 0.85rem + 0.6vw, 1.35rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--cyan-300);
+}
 .stat__label { margin-top: 0.6rem; color: var(--muted-on-dark); font-size: var(--fs-sm); }
 
 @media (min-width: 1024px) {
