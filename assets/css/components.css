@@ -510,7 +510,7 @@
 }
 @media (min-width: 1024px) { .cabling { grid-template-columns: 0.9fr 1.1fr; } }
 
-/* ---------- Proyectos por segmento ---------- */
+/* ---------- Soluciones por segmento (#soluciones) ---------- */
 .projects { display: grid; gap: 1.25rem; }
 @media (min-width: 900px) { .projects { grid-template-columns: repeat(3, 1fr); } }
 

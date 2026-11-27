@@ -93,7 +93,7 @@
     window.open(cfg.waLink(buildMessage()), "_blank", "noopener");
   });
 
-  /* Botones externos (p. ej. tarjetas de proyectos) que preseleccionan un segmento:
+  /* Botones externos (p. ej. tarjetas de #soluciones) que preseleccionan un segmento:
      <a href="#cotizar" data-segment="negocio"> */
   document.querySelectorAll("[data-segment]").forEach(function (btn) {
     btn.addEventListener("click", function () {
